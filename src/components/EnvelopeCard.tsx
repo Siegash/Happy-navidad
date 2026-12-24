@@ -1,4 +1,4 @@
-import { Music, MailOpen } from 'lucide-react';
+import { MailOpen } from 'lucide-react';
 import { CARD_MESSAGE } from '../data/cardData';
 import { AnimeStar, HollySprig } from './WinterDecor';
 
@@ -217,11 +217,8 @@ export function EnvelopeCard({ opening, onOpen }: EnvelopeCardProps) {
           <span>{opening ? 'Abrindo carta...' : 'Clique na carta para abrir'}</span>
         </button>
 
-        <p className="inline-flex items-center gap-1.5 text-xs text-[#fbf5ea]/85 drop-shadow-[0_1px_10px_rgba(0,0,0,0.9)]">
-          <Music className="h-3.5 w-3.5 text-[#e4b660]" />
-          <span>
-            Ao abrir, toca <strong className="font-semibold text-[#f5d896]">{CARD_MESSAGE.songTitle}</strong> · {CARD_MESSAGE.songArtist}
-          </span>
+        <p className="inline-flex items-center gap-1.5 text-xs text-[#fbf5ea]/88 drop-shadow-[0_1px_10px_rgba(0,0,0,0.9)]">
+          <span>Olha deu trabalho, mas foi de coração 💓</span>
         </p>
       </div>
     </section>

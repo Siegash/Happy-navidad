@@ -147,14 +147,8 @@ export default function App() {
             <CollageCard onSelectArtwork={setSelectedArtwork} />
 
             {/* Quiet footer cue */}
-            <footer className="mt-6 flex flex-col items-center gap-1 text-center text-xs text-[#fbf5ea]/65 sm:flex-row sm:gap-2">
-              <span>Clique em qualquer foto para ampliar</span>
-              <span aria-hidden="true" className="hidden sm:inline">
-                ·
-              </span>
-              <span>
-                Música: {CARD_MESSAGE.songTitle} ({CARD_MESSAGE.songArtist})
-              </span>
+            <footer className="mt-6 flex flex-col items-center gap-1 text-center text-xs text-[#fbf5ea]/75">
+              <span>Olha deu trabalho, mas foi de coração 💓</span>
             </footer>
           </section>
         )}
